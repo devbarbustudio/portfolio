@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Janoy R.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Roboto', sans-serif; }
+    body { background-color: #f5f5f5; color: #333; line-height: 1.6; scroll-behavior: smooth; }
+    header { background-color: #1e1e2f; color: #fff; padding: 60px 20px; text-align: center; position: relative; }
+    header h1 { font-size: 3em; margin-bottom: 10px; animation: fadeInDown 1s ease; }
+    header p { font-size: 1.3em; color: #ccc; animation: fadeIn 2s ease; }
+
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    h2 { color: #1e1e2f; margin-bottom: 30px; border-bottom: 3px solid #1e1e2f; display: inline-block; padding-bottom: 5px; }
+    ul { list-style-type: none; padding-left: 0; }
+    li { margin-bottom: 10px; }
+    .skills, .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+    blockquote { font-style: italic; color: #555; border-left: 4px solid #1e1e2f; padding-left: 15px; margin: 10px 0; }
+    a { color: #1e1e2f; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { text-align: center; padding: 20px; background-color: #1e1e2f; color: #fff; margin-top: 40px; }
+
+    .highlight { color: #ff7f50; font-weight: bold; }
+    .badge { display: inline-block; background-color: #1e1e2f; color: #fff; padding: 5px 10px; border-radius: 12px; margin: 3px; font-size: 0.9em; }
+
+    @keyframes fadeInDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Janoy R.</h1>
+  <p>Développement | Cybersécurité | Support Communautaire</p>
+</header>
+
+<section id="about">
+  <h2>À propos de moi</h2>
+  <p>Depuis mes 16 ans, je transforme ma passion pour l’informatique en <span class="highlight">solutions concrètes et performantes</span>. Aujourd’hui, à 26 ans, je suis <strong>auto-entrepreneur</strong>, disponible <strong>24/7</strong>, spécialisé dans le développement de serveurs FiveM et Rust, la création de sites web et le support communautaire.</p>
+  <blockquote>“Réactif, autonome et toujours connecté, je m’assure que vos projets avancent sans accrocs.”</blockquote>
+</section>
+
+<section id="skills">
+  <h2>Compétences Techniques</h2>
+  <div class="skills">
+    <div class="card">
+      <h3>💻 Langages</h3>
+      <span class="badge">Python</span>
+      <span class="badge">HTML</span>
+      <span class="badge">CSS</span>
+      <span class="badge">JavaScript</span>
+      <span class="badge">Java</span>
+    </div>
+    <div class="card">
+      <h3>🌐 Web & Dev</h3>
+      <ul>
+        <li>Création de sites web</li>
+        <li>Intégration front-end / back-end</li>
+        <li>Scripts personnalisés</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>🖥️ Systèmes & Réseaux</h3>
+      <ul>
+        <li>Administration serveur</li>
+        <li>Configuration réseau</li>
+        <li>Sécurité</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>🛡️ Support & Community</h3>
+      <ul>
+        <li>Gestion tickets Discord</li>
+        <li>Modération & relation client</li>
+        <li>Support technique</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Expérience Communautaire</h2>
+  <div class="skills">
+    <div class="card">
+      <h3>FiveM</h3>
+      <ul>
+        <li>Création et configuration de serveurs personnalisés</li>
+        <li>Correction, optimisation et création de scripts</li>
+        <li>Assistance aux nouveaux développeurs</li>
+        <li>Support quotidien via Discord</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Rust</h3>
+      <ul>
+        <li>Développement et gestion de serveurs sur mesure</li>
+        <li>Plugins et scripts personnalisés</li>
+        <li>Modération et support communautaire</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Web</h3>
+      <ul>
+        <li>Sites vitrine et projets web personnalisés</li>
+        <li>Optimisation front-end et back-end</li>
+        <li>Sécurité et performance</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2>Témoignages</h2>
+  <div class="skills">
+    <div class="card"><blockquote>“Janoy est un pilier de notre communauté. Son travail a amélioré la stabilité de notre serveur. Ultra pro.” – Liberty RP</blockquote></div>
+    <div class="card"><blockquote>“Toujours là, même en pleine nuit. Merci pour ton aide précieuse !” – RyZe#4921</blockquote></div>
+    <div class="card"><blockquote>“Sérieux, rapide, pro. Rien à dire, c’est carré.” – Alexv_94</blockquote></div>
+    <div class="card"><blockquote>“Très bon relationnel, très fiable. A grandement aidé notre équipe staff.” – Fondateur Atlas RP</blockquote></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projets & Passe-temps</h2>
+  <div class="projects">
+    <div class="card">Serveurs FiveM & Rust sur mesure</div>
+    <div class="card">Création de sites web modernes</div>
+    <div class="card">Support communautaire Discord</div>
+    <div class="card">Veille technologique en cybersécurité</div>
+    <div class="card">Apprentissage avancé du Blackfont</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p><strong>Discord :</strong> <a href="https://discord.com/users/le_barbu_">le_barbu_</a></p>
+  <p><strong>Disponibilité :</strong> 24/7</p>
+  <p><strong>Mode de travail :</strong> Réactif, autonome et toujours connecté</p>
+</section>
+
+<footer>
+  &copy; 2025 Janoy R. – Portfolio
+</footer>
+
+</body>
+</html>
